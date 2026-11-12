@@ -49,33 +49,35 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 .empty{margin:24px 0;color:var(--muted);display:none}
 .note{margin-top:28px;font-size:12.5px;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
 @media (max-width:520px){body{font-size:14.5px}ul.posts .d{flex-basis:64px;font-size:11.5px}ul.posts .full{margin-left:0}.rub-grid{grid-template-columns:1fr}}
-</style>
+ .posts .row.plain{color:var(--muted);cursor:default} .posts .row.plain .arr{display:none}</style>
 </head>
 <body>
 <main class="page">
 <p class="kicker">Канал «МаТема» в MAX · архив</p>
 <h1>Архив канала</h1>
-<p class="lede">Все текстовые посты канала в MAX — с 11 февраля по 1 ноября 2026. Выберите рубрику или найдите пост по заголовку. Ссылки ведут на посты в MAX; у постов без ссылки текст раскрывается здесь же.</p>
-<div class="stats"><span>Постов: <b>179</b></span><span>Со ссылкой: <b>178</b></span><span>Период: <b>11.02.2026 — 01.11.2026</b></span></div>
+<p class="lede">Все текстовые посты канала в MAX — с 11 февраля по 12 ноября 2026. Выберите рубрику или найдите пост по заголовку. Ссылки ведут на посты в MAX.</p>
+<div class="stats"><span>Постов: <b>193</b></span><span>Со ссылкой: <b>193</b></span><span>Период: <b>11.02.2026 — 12.11.2026</b></span></div>
 <details class="rubricator" open><summary>Рубрикатор канала</summary><div class="rub-grid">
-<button type="button" class="rub-card active" data-rubric="all"><span class="cnt">179</span><b>Все посты</b><span>весь архив канала</span></button>
-<button type="button" class="rub-card" data-rubric="ege_base"><span class="cnt">11</span><b>⚪️ ЕГЭ база</b><span>задачи базовой математики</span></button>
+<button type="button" class="rub-card active" data-rubric="all"><span class="cnt">193</span><b>Все посты</b><span>весь архив канала</span></button>
+<button type="button" class="rub-card" data-rubric="ege_base"><span class="cnt">13</span><b>⚪️ ЕГЭ база</b><span>задачи базовой математики</span></button>
 <button type="button" class="rub-card" data-rubric="ege_prof"><span class="cnt">13</span><b>🟤 ЕГЭ профиль</b><span>задачи профильной математики</span></button>
-<button type="button" class="rub-card" data-rubric="task"><span class="cnt">48</span><b>🔴 Задача дня</b><span>утром условие, вечером разбор</span></button>
-<button type="button" class="rub-card" data-rubric="live"><span class="cnt">21</span><b>🔵 Живая математика</b><span>математика в быту и вокруг нас</span></button>
-<button type="button" class="rub-card" data-rubric="fig"><span class="cnt">20</span><b>🟢 Фигурально говоря</b><span>геометрия наглядно</span></button>
-<button type="button" class="rub-card" data-rubric="game"><span class="cnt">17</span><b>🟠 Игротека</b><span>математика, спрятанная в играх</span></button>
-<button type="button" class="rub-card" data-rubric="person"><span class="cnt">13</span><b>🟡 Персоналии</b><span>судьбы за формулами</span></button>
-<button type="button" class="rub-card" data-rubric="eureka"><span class="cnt">19</span><b>🟣 Эврика</b><span>парадоксы и моменты озарения</span></button>
+<button type="button" class="rub-card" data-rubric="task"><span class="cnt">52</span><b>🔴 Задача дня</b><span>утром условие, вечером разбор</span></button>
+<button type="button" class="rub-card" data-rubric="live"><span class="cnt">22</span><b>🔵 Живая математика</b><span>математика в быту и вокруг нас</span></button>
+<button type="button" class="rub-card" data-rubric="fig"><span class="cnt">22</span><b>🟢 Фигурально говоря</b><span>геометрия наглядно</span></button>
+<button type="button" class="rub-card" data-rubric="game"><span class="cnt">18</span><b>🟠 Игротека</b><span>математика, спрятанная в играх</span></button>
+<button type="button" class="rub-card" data-rubric="person"><span class="cnt">14</span><b>🟡 Персоналии</b><span>судьбы за формулами</span></button>
+<button type="button" class="rub-card" data-rubric="eureka"><span class="cnt">21</span><b>🟣 Эврика</b><span>парадоксы и моменты озарения</span></button>
 <button type="button" class="rub-card" data-rubric="olymp"><span class="cnt">5</span><b>⚫️ Олимпиада</b><span>олимпиадные задачи</span></button>
-<button type="button" class="rub-card" data-rubric="fact"><span class="cnt">2</span><b>📌 Факт дня</b><span>короткие факты о числах</span></button>
+<button type="button" class="rub-card" data-rubric="fact"><span class="cnt">3</span><b>📌 Факт дня</b><span>короткие факты о числах</span></button>
 <button type="button" class="rub-card" data-rubric="other"><span class="cnt">10</span><b>📎 Разное</b><span>посты вне рубрик</span></button>
 </div></details>
 <div class="controls"><input class="q" id="q" type="search" placeholder="Поиск по заголовкам…"><span class="found" id="found"></span></div>
 <p class="empty" id="empty">Ничего не нашлось — попробуйте другой запрос.</p>
 <section class="rub" data-section="ege_base">
-<h2>⚪️ ЕГЭ база <span class="n">· 11</span></h2>
+<h2>⚪️ ЕГЭ база <span class="n">· 13</span></h2>
 <ul class="posts">
+<li data-rubric="ege_base" data-title="аквариум"><a class="row" href="https://max.ru/channel_matheme/AaG-oTTrAho" target="_blank" rel="noopener"><span class="d">09.11.2026</span><span class="t">Аквариум</span><span class="arr">→</span></a></li>
+<li data-rubric="ege_base" data-title="печь для бани: считайте не цену, а сезон"><a class="row" href="https://max.ru/channel_matheme/AaGftE1bOz8" target="_blank" rel="noopener"><span class="d">03.11.2026</span><span class="t">Печь для бани: считайте не цену, а сезон</span><span class="arr">→</span></a></li>
 <li data-rubric="ege_base" data-title="−3² и (−3)²: где прячется минус"><a class="row" href="https://max.ru/channel_matheme/AaGDu9bzLIA" target="_blank" rel="noopener"><span class="d">28.10.2026</span><span class="t">−3² и (−3)²: где прячется минус</span><span class="arr">→</span></a></li>
 <li data-rubric="ege_base" data-title="лодка и течение: две скорости без системы"><a class="row" href="https://max.ru/channel_matheme/AaF5KizPA58" target="_blank" rel="noopener"><span class="d">26.10.2026</span><span class="t">Лодка и течение: две скорости без системы</span><span class="arr">→</span></a></li>
 <li data-rubric="ege_base" data-title="ремонт не терпит округлений вниз"><a class="row" href="https://max.ru/channel_matheme/AaEuky9VOgU" target="_blank" rel="noopener"><span class="d">12.10.2026</span><span class="t">Ремонт не терпит округлений вниз</span><span class="arr">→</span></a></li>
@@ -106,8 +108,12 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="ege_prof" data-title="логарифмическое выражение"><a class="row" href="https://max.ru/channel_matheme/AZyT2w8ZGp8" target="_blank" rel="noopener"><span class="d">25.02.2026</span><span class="t">Логарифмическое выражение</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="task">
-<h2>🔴 Задача дня <span class="n">· 48</span></h2>
+<h2>🔴 Задача дня <span class="n">· 52</span></h2>
 <ul class="posts">
+<li data-rubric="task" data-title="радиус вписанной окружности"><a class="row" href="https://max.ru/channel_matheme/AaHDt_58CSw" target="_blank" rel="noopener"><span class="d">10.11.2026</span><span class="t">Радиус вписанной окружности</span><span class="arr">→</span></a></li>
+<li data-rubric="task" data-title="разбор: радиус вписанной окружности"><a class="row" href="https://max.ru/channel_matheme/AaHGSFvVTno" target="_blank" rel="noopener"><span class="d">10.11.2026</span><span class="t">Разбор: радиус вписанной окружности</span><span class="arr">→</span></a></li>
+<li data-rubric="task" data-title="две верёвки и 45 минут"><a class="row" href="https://max.ru/channel_matheme/AaGk7-K3bQg" target="_blank" rel="noopener"><span class="d">04.11.2026</span><span class="t">Две верёвки и 45 минут</span><span class="arr">→</span></a></li>
+<li data-rubric="task" data-title="разбор: 45 минут из двух верёвок"><a class="row" href="https://max.ru/channel_matheme/AaGnyy2wOyY" target="_blank" rel="noopener"><span class="d">04.11.2026</span><span class="t">Разбор: 45 минут из двух верёвок</span><span class="arr">→</span></a></li>
 <li data-rubric="task" data-title="математика на кухне: задача о трёх котлетах"><a class="row" href="https://max.ru/channel_matheme/AaFaN-yJJrE" target="_blank" rel="noopener"><span class="d">20.10.2026</span><span class="t">Математика на кухне: задача о трёх котлетах</span><span class="arr">→</span></a></li>
 <li data-rubric="task" data-title="дележ по-пиратски"><a class="row" href="https://max.ru/channel_matheme/AaEzJ45kLys" target="_blank" rel="noopener"><span class="d">13.10.2026</span><span class="t">Дележ по-пиратски</span><span class="arr">→</span></a></li>
 <li data-rubric="task" data-title="разбор: как старший оставляет себе 98 монет"><a class="row" href="https://max.ru/channel_matheme/AaE2yYc-JsE" target="_blank" rel="noopener"><span class="d">13.10.2026</span><span class="t">Разбор: как старший оставляет себе 98 монет</span><span class="arr">→</span></a></li>
@@ -158,8 +164,9 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="task" data-title="как решать задачи на сложные проценты с помощью логарифмов?"><a class="row" href="https://max.ru/channel_matheme/AZxQ-SQvD28" target="_blank" rel="noopener"><span class="d">12.02.2026</span><span class="t">КАК РЕШАТЬ ЗАДАЧИ НА СЛОЖНЫЕ ПРОЦЕНТЫ С ПОМОЩЬЮ ЛОГАРИФМОВ?</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="live">
-<h2>🔵 Живая математика <span class="n">· 21</span></h2>
+<h2>🔵 Живая математика <span class="n">· 22</span></h2>
 <ul class="posts">
+<li data-rubric="live" data-title="почему цены заканчиваются на 99"><a class="row" href="https://max.ru/channel_matheme/AaGmqO6mUNo" target="_blank" rel="noopener"><span class="d">04.11.2026</span><span class="t">Почему цены заканчиваются на 99</span><span class="arr">→</span></a></li>
 <li data-rubric="live" data-title="ночь перед ноябрём: сутки на 25 часов"><a class="row" href="https://max.ru/channel_matheme/AaGSddjLC_k" target="_blank" rel="noopener"><span class="d">31.10.2026</span><span class="t">Ночь перед ноябрём: сутки на 25 часов</span><span class="arr">→</span></a></li>
 <li data-rubric="live" data-title="почему случайный порядок песен кажется поломкой"><a class="row" href="https://max.ru/channel_matheme/AaE4pupff2Q" target="_blank" rel="noopener"><span class="d">14.10.2026</span><span class="t">Почему случайный порядок песен кажется поломкой</span><span class="arr">→</span></a></li>
 <li data-rubric="live" data-title="почему чипсы не ломаются, если сжать их с краёв"><a class="row" href="https://max.ru/channel_matheme/AaEZuKmrTKc" target="_blank" rel="noopener"><span class="d">08.10.2026</span><span class="t">Почему чипсы не ломаются, если сжать их с краёв</span><span class="arr">→</span></a></li>
@@ -183,22 +190,11 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="live" data-title="как соцсети угадывают ваши мысли (это не магия)"><a class="row" href="https://max.ru/channel_matheme/AZxMK_2-c0U" target="_blank" rel="noopener"><span class="d">11.02.2026</span><span class="t">Как соцсети угадывают ваши мысли (это не магия)</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="fig">
-<h2>🟢 Фигурально говоря <span class="n">· 20</span></h2>
+<h2>🟢 Фигурально говоря <span class="n">· 22</span></h2>
 <ul class="posts">
-<li data-rubric="fig" data-title="почему лист сдаётся на седьмом сгибе"><details><summary><span class="d">31.10.2026</span><span class="t">Почему лист сдаётся на седьмом сгибе</span></summary><div class="full">🟢 #Фигурально_говоря | Почему лист сдаётся на седьмом сгибе
-
-Возьмите обычный лист и складывайте пополам: раз, два, три… На шестом-седьмом он упрётся — дальше не сложить. 
-
-Каждый сгиб удваивает слои: 2, 4, 8, 16… После семи сложений их 128. Лист толщиной 0,1 мм превращается в стопку больше сантиметра.
-
-Но главное — длина. Каждый слой нужно обернуть вокруг сгиба, и требуемая длина растёт как квадрат числа слоёв: сложили ещё раз — слоёв вдвое больше, а бумаги нужно вчетверо больше. Для 12 сложений — примерно километр.
-
-В 2002 году школьница Бритни Галливан взяла рулон туалетной бумаги длиной 1,2 километра — и сложила его пополам 12 раз. Не трюк: просто очень длинная и тонкая бумага.
-
-🎯 Задача на слои. 
-Лист сложили пополам 6 раз, сделали 2 сквозных прокола и развернули. Сколько отверстий в листе?
-
-#Геометрия #МаТема</div></details></li>
+<li data-rubric="fig" data-title="почему всё держится на треугольниках"><a class="row" href="https://max.ru/channel_matheme/AaHQTXVSbsw" target="_blank" rel="noopener"><span class="d">12.11.2026</span><span class="t">Почему всё держится на треугольниках</span><span class="arr">→</span></a></li>
+<li data-rubric="fig" data-title="почему лист а4 не мог быть другим"><a class="row" href="https://max.ru/channel_matheme/AaGp53s3AwQ" target="_blank" rel="noopener"><span class="d">05.11.2026</span><span class="t">Почему лист А4 не мог быть другим</span><span class="arr">→</span></a></li>
+<li data-rubric="fig" data-title="почему лист сдаётся на седьмом сгибе"><a class="row" href="https://max.ru/channel_matheme/AaGQoKCBSTs" target="_blank" rel="noopener"><span class="d">31.10.2026</span><span class="t">Почему лист сдаётся на седьмом сгибе</span><span class="arr">→</span></a></li>
 <li data-rubric="fig" data-title="башня шухова: прямые, которые притворяются кривыми"><a class="row" href="https://max.ru/channel_matheme/AaE9475Mejk" target="_blank" rel="noopener"><span class="d">15.10.2026</span><span class="t">Башня Шухова: прямые, которые притворяются кривыми</span><span class="arr">→</span></a></li>
 <li data-rubric="fig" data-title="комната, которая обманывает ваши глаза (и мозг)"><a class="row" href="https://max.ru/channel_matheme/AaEUVZjRCco" target="_blank" rel="noopener"><span class="d">07.10.2026</span><span class="t">Комната, которая обманывает ваши глаза (и мозг)</span><span class="arr">→</span></a></li>
 <li data-rubric="fig" data-title="инженер с восемью ногами, который не читал сопромата"><a class="row" href="https://max.ru/channel_matheme/AaD11f5jLsQ" target="_blank" rel="noopener"><span class="d">01.10.2026</span><span class="t">Инженер с восемью ногами, который не читал сопромата</span><span class="arr">→</span></a></li>
@@ -220,8 +216,9 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="fig" data-title="кривая коха и снежинка — когда длина становится бесконечной, а площадь — конечной"><a class="row" href="https://max.ru/channel_matheme/AZxQ7xPVAFc" target="_blank" rel="noopener"><span class="d">11.02.2026</span><span class="t">Кривая Коха и снежинка — когда длина становится бесконечной, а площадь — конечной</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="game">
-<h2>🟠 Игротека <span class="n">· 17</span></h2>
+<h2>🟠 Игротека <span class="n">· 18</span></h2>
 <ul class="posts">
+<li data-rubric="game" data-title="2048: игра, в которой проигрывает не реакция"><a class="row" href="https://max.ru/channel_matheme/AaGu6jdWCXs" target="_blank" rel="noopener"><span class="d">06.11.2026</span><span class="t">2048: игра, в которой проигрывает не реакция</span><span class="arr">→</span></a></li>
 <li data-rubric="game" data-title="головоломка &quot;морской бой&quot;"><a class="row" href="https://max.ru/channel_matheme/AaGMOGNvK5U" target="_blank" rel="noopener"><span class="d">30.10.2026</span><span class="t">Головоломка &quot;Морской бой&quot;</span><span class="arr">→</span></a></li>
 <li data-rubric="game" data-title="число бога в кубике рубика: 20 шагов до порядка"><a class="row" href="https://max.ru/channel_matheme/AaFDseQZUqE" target="_blank" rel="noopener"><span class="d">16.10.2026</span><span class="t">Число Бога в кубике Рубика: 20 шагов до порядка</span><span class="arr">→</span></a></li>
 <li data-rubric="game" data-title="доббль: почему совпадение есть всегда"><a class="row" href="https://max.ru/channel_matheme/AaEgzNXNcLE" target="_blank" rel="noopener"><span class="d">09.10.2026</span><span class="t">Доббль: почему совпадение есть всегда</span><span class="arr">→</span></a></li>
@@ -241,8 +238,9 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="game" data-title=": ханойские башни"><a class="row" href="https://max.ru/channel_matheme/AZxgdg6Uf9I" target="_blank" rel="noopener"><span class="d">15.02.2026</span><span class="t">: Ханойские башни</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="person">
-<h2>🟡 Персоналии <span class="n">· 13</span></h2>
+<h2>🟡 Персоналии <span class="n">· 14</span></h2>
 <ul class="posts">
+<li data-rubric="person" data-title="алан тьюринг: человек, который придумал компьютер"><a class="row" href="https://max.ru/channel_matheme/AaG2fhuREtw" target="_blank" rel="noopener"><span class="d">07.11.2026</span><span class="t">Алан Тьюринг: человек, который придумал компьютер</span><span class="arr">→</span></a></li>
 <li data-rubric="person" data-title="календарь математических историй на 29 октября"><a class="row" href="https://max.ru/channel_matheme/AaGF7EDMYoQ" target="_blank" rel="noopener"><span class="d">29.10.2026</span><span class="t">Календарь математических историй на 29 октября</span><span class="arr">→</span></a></li>
 <li data-rubric="person" data-title="джон фон нейман: самая быстрая голова xx века"><a class="row" href="https://max.ru/channel_matheme/AaFIjXB0elA" target="_blank" rel="noopener"><span class="d">17.10.2026</span><span class="t">Джон фон Нейман: самая быстрая голова XX века</span><span class="arr">→</span></a></li>
 <li data-rubric="person" data-title="кэтрин джонсон: «посчитайте, и я полечу»"><a class="row" href="https://max.ru/channel_matheme/AaEkYeUWQ7I" target="_blank" rel="noopener"><span class="d">10.10.2026</span><span class="t">Кэтрин Джонсон: «посчитайте, и я полечу»</span><span class="arr">→</span></a></li>
@@ -258,8 +256,10 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="person" data-title="лобачевский: математик, опередивший своё время на 40 лет"><a class="row" href="https://max.ru/channel_matheme/AZyqRy2-BAY" target="_blank" rel="noopener"><span class="d">01.03.2026</span><span class="t">Лобачевский: математик, опередивший своё время на 40 лет</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="eureka">
-<h2>🟣 Эврика <span class="n">· 19</span></h2>
+<h2>🟣 Эврика <span class="n">· 21</span></h2>
 <ul class="posts">
+<li data-rubric="eureka" data-title="бывает ли треугольник с двумя прямыми углами?"><a class="row" href="https://max.ru/channel_matheme/AaHI6vtPM_U" target="_blank" rel="noopener"><span class="d">11.11.2026</span><span class="t">Бывает ли треугольник с двумя прямыми углами?</span><span class="arr">→</span></a></li>
+<li data-rubric="eureka" data-title="три дома и три колодца"><a class="row" href="https://max.ru/channel_matheme/AaG8Tfz2a0I" target="_blank" rel="noopener"><span class="d">08.11.2026</span><span class="t">Три дома и три колодца</span><span class="arr">→</span></a></li>
 <li data-rubric="eureka" data-title="почему 1-2-3-4-5-6 — плохая ставка"><a class="row" href="https://max.ru/channel_matheme/AaGYO0RFGcU" target="_blank" rel="noopener"><span class="d">01.11.2026</span><span class="t">Почему 1-2-3-4-5-6 — плохая ставка</span><span class="arr">→</span></a></li>
 <li data-rubric="eureka" data-title="ахиллес и черепаха: как обогнать бесконечность"><a class="row" href="https://max.ru/channel_matheme/AaFzhUEIFlY" target="_blank" rel="noopener"><span class="d">25.10.2026</span><span class="t">Ахиллес и черепаха: как обогнать бесконечность</span><span class="arr">→</span></a></li>
 <li data-rubric="eureka" data-title="почему у ваших друзей больше друзей, чем у вас?"><a class="row" href="https://max.ru/channel_matheme/AaFNgD5OUwI" target="_blank" rel="noopener"><span class="d">18.10.2026</span><span class="t">Почему у ваших друзей больше друзей, чем у вас?</span><span class="arr">→</span></a></li>
@@ -290,8 +290,9 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="olymp" data-title="олимпиадная задача, которую можно решить за минуту (если знать секрет)"><a class="row" href="https://max.ru/channel_matheme/AZ-jEiv1YjY" target="_blank" rel="noopener"><span class="d">27.07.2026</span><span class="t">Олимпиадная задача, которую можно решить за минуту (если знать секрет)</span><span class="arr">→</span></a></li>
 </ul></section>
 <section class="rub" data-section="fact">
-<h2>📌 Факт дня <span class="n">· 2</span></h2>
+<h2>📌 Факт дня <span class="n">· 3</span></h2>
 <ul class="posts">
+<li data-rubric="fact" data-title="7.11"><a class="row" href="https://max.ru/channel_matheme/AaG0S9d_b8o" target="_blank" rel="noopener"><span class="d">07.11.2026</span><span class="t">7.11</span><span class="arr">→</span></a></li>
 <li data-rubric="fact" data-title="285: пушечные ядра и сумма квадратов"><a class="row" href="https://max.ru/channel_matheme/AaEqHE_1f6E" target="_blank" rel="noopener"><span class="d">11.10.2026</span><span class="t">285: Пушечные ядра и сумма квадратов</span><span class="arr">→</span></a></li>
 <li data-rubric="fact" data-title="22 сентября"><a class="row" href="https://max.ru/channel_matheme/AaDHLAeOaeQ" target="_blank" rel="noopener"><span class="d">22.09.2026</span><span class="t">22 сентября</span><span class="arr">→</span></a></li>
 </ul></section>
@@ -309,7 +310,7 @@ ul.posts .full{margin:2px 0 8px 92px;color:var(--soft);white-space:pre-wrap;font
 <li data-rubric="other" data-title="🎼 математическая дискотека"><a class="row" href="https://max.ru/channel_matheme/AZxQ7VxwAFc" target="_blank" rel="noopener"><span class="d">11.02.2026</span><span class="t">🎼 МАТЕМАТИЧЕСКАЯ ДИСКОТЕКА</span><span class="arr">→</span></a></li>
 <li data-rubric="other" data-title="беседа за чайным столом об одном математическом недоразумении"><a class="row" href="https://max.ru/channel_matheme/AZxQ7ozUAFc" target="_blank" rel="noopener"><span class="d">11.02.2026</span><span class="t">Беседа за чайным столом об одном математическом недоразумении</span><span class="arr">→</span></a></li>
 </ul></section>
-<p class="note">Архив собран из выгрузки канала: 173 текстовых поста (10.02—31.10.2026). Ссылки на посты добавляются через редактор архива.</p>
+<p class="note">Архив собран из выгрузки канала: 193 текстовых поста (11.02.2026 — 12.11.2026). Ссылки на посты добавляются через редактор архива.</p>
 </main>
 <script>
 (function(){'use strict';var q=document.getElementById('q'),cards=Array.prototype.slice.call(document.querySelectorAll('.rub-card'));var sections=Array.prototype.slice.call(document.querySelectorAll('section.rub'));var items=Array.prototype.slice.call(document.querySelectorAll('ul.posts > li'));var found=document.getElementById('found'),empty=document.getElementById('empty');var active='all';function apply(){var query=(q.value||'').toLowerCase().trim(),shown=0;items.forEach(function(li){var okR=(active==='all')||(li.getAttribute('data-rubric')===active);var okQ=!query||(li.getAttribute('data-title')||'').indexOf(query)>=0;var ok=okR&&okQ;li.style.display=ok?'':'none';if(ok){shown++;}});sections.forEach(function(sec){var any=sec.querySelectorAll('ul.posts > li:not([style*="display: none"])').length;sec.style.display=any?'':'none';});found.textContent=shown+' из '+items.length;empty.style.display=shown?'none':'';}cards.forEach(function(c){c.addEventListener('click',function(){active=c.getAttribute('data-rubric');cards.forEach(function(x){x.className='rub-card'+(x===c?' active':'');});apply();var sec=document.querySelector('section.rub[data-section="'+active+'"]');if(sec){window.scrollTo({top:sec.getBoundingClientRect().top+window.pageYOffset-12,behavior:'smooth'});}else{window.scrollTo({top:document.getElementById('q').getBoundingClientRect().top+window.pageYOffset-12,behavior:'smooth'});}});});q.addEventListener('input',apply);apply();})();
